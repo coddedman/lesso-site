@@ -4,7 +4,7 @@ title: Lesso privacy policy
 
 # Lesso privacy policy
 
-*Effective 22 December 2026 · Published by LISE INFOTECH PRIVATE LIMITED, Indore, India · Contact: [info@liseinfotech.com](mailto:info@liseinfotech.com)*
+*Effective 23 December 2026 · Published by LISE INFOTECH PRIVATE LIMITED, Indore, India · Contact: [info@liseinfotech.com](mailto:info@liseinfotech.com)*
 
 **Lesso works on your iPhone.** It helps you find photos, screenshots, videos, files and mail you may want to remove. Your photos and files are analysed on your iPhone and never uploaded.
 
@@ -24,7 +24,7 @@ title: Lesso privacy policy
 You can sign in with Apple in Settings ▸ Account. Everything works without signing in. Lesso does not ask for your name or email. It keeps only the anonymous identifier Apple gives this app, on your iPhone. There is no Lesso server account. Signing out removes the identifier.
 
 ## Anonymous usage counts
-Unless you turn it off in Settings ▸ Usage, Lesso sends anonymous usage counts to TelemetryDeck, an analytics service hosted in the EU. They show us which features help: for example "app opened" or "photos removed: 10-49". Each event carries the app and iOS version and a random identifier created on your iPhone. That identifier is not linked to your name, Apple account or device. Events never include photos, file names, mail, sizes or anything Lesso found in your library. We do not use this data for tracking or advertising.
+Unless you turn it off in Settings ▸ Usage, Lesso sends anonymous usage counts to TelemetryDeck, an analytics service hosted in the EU. They show us which features help: for example "app opened" or "photos removed: 10-49". They also tell us how often iOS closed the app unexpectedly, for example because of a crash or too much memory use, so we can fix it. These are counts only; Lesso does not send crash reports. Each event carries the app and iOS version and a random identifier created on your iPhone. That identifier is not linked to your name, Apple account or device. Events never include photos, file names, mail, sizes or anything Lesso found in your library. We do not use this data for tracking or advertising.
 
 ## Gmail (optional)
 Lesso connects to Gmail only when you choose Connect Gmail, and only to the Google account you pick.
